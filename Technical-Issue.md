@@ -2,7 +2,7 @@
 
 1. 여러 대의 서버에 흩어져 있는 세션을 어떻게 관리해야할까? 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/%EC%97%AC%EB%9F%AC-%EB%8C%80%EC%9D%98-%EC%84%9C%EB%B2%84%EC%97%90-%ED%9D%A9%EC%96%B4%EC%A0%B8-%EC%9E%88%EB%8A%94-%EC%84%B8%EC%85%98%EC%9D%84-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B4%80%EB%A6%AC%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
 
-2. 세션 스토리지로 어떤 것을 사용할까? In-Memory VS Disk 👉
+2. 세션 스토리지로 어떤 것을 사용할까? In-Memory VS Disk 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/%EC%84%B8%EC%85%98-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80%EB%A1%9C-%EC%96%B4%EB%96%A4-%EA%B2%83%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A0%EA%B9%8C%3F-In-Memory-VS-Disk)
 
 3. Spring Seucurity와 JWT token 적용기 👉
 
