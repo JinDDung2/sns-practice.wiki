@@ -1,14 +1,23 @@
-# 📁 프로젝트를 진행하면서 고민했던 내용들
+**sns-practice**는 Instagram, Twitter, Facebook과(와) 같은 SNS 서비스를 개발하는 프로젝트입니다. 벡엔드에 초점을 맞춰 백엔드 개발에 주력했습니다. 각 기능마다 단순히 구현하는 것이 아닌 어떻게 하면 더 많은 트래픽을 견딜 수 있을지 고민하며 개발했습니다. 또한, 객체 지향 설계 원칙을 최대한 준수하며 코드의 재사용성 및 유지보수성을 높일 수 있도록 노력했습니다.
+***
+✅ 사용 기술 및 개발 환경
+<br/>
+<br/>
+Java, Spring Boot, IntelliJ, Gradle, MySQL, Redis, Docker, EC2
+***
 
-## 1. 여러 대의 서버에 흩어져 있는 세션을 어떻게 관리해야할까? 👉
+* Architecture
 
-## 2. 세션 스토리지로 어떤 것을 사용할까? In-Memory VS Disk 👉
+  * MySQL Architecture
 
-## 3. Spring Seucurity와 JWT token 적용기 👉
+  * Redis Architecture
 
-## 4. Spring Cache 활용하여 읽기 작업 성능 향상 👉
+* ERD
 
-## 5. 효율적인 캐시 띄우기를 위한 Redis LFU Eviction 정책 고민 👉
+* Use Case
 
-## 6. Redis 성능 향상을 위한 Redis 세션 저장소와 캐시 저장소의 분리 👉
+* Session Management
 
+* Cache Management
+
+* Technical Issue
