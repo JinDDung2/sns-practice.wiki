@@ -20,4 +20,4 @@ Java, Spring Boot, IntelliJ, Gradle, MySQL, Redis, Docker, EC2
 
 * Cache Management
 
-* Technical Issue
+* [Technical Issue](https://github.com/JinDDung2/sns-practice/wiki/Technical-Issue)
