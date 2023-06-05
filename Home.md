@@ -6,7 +6,7 @@
 Java, Spring Boot, IntelliJ, Gradle, MySQL, Redis, Docker, EC2
 ***
 
-* Architecture
+* [Architecture](https://github.com/JinDDung2/sns-practice/wiki/MySQL-Architecture)
 
   * [MySQL Architecture](https://github.com/JinDDung2/sns-practice/wiki/MySQL-Architecture)
 
