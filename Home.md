@@ -8,16 +8,16 @@ Java, Spring Boot, IntelliJ, Gradle, MySQL, Redis, Docker, EC2
 
 * Architecture
 
-  * MySQL Architecture
+  * [MySQL Architecture](https://github.com/JinDDung2/sns-practice/wiki/MySQL-Architecture)
 
-  * Redis Architecture
+  * [Redis Architecture](https://github.com/JinDDung2/sns-practice/wiki/Redis-Architecture)
 
-* ERD
+* [ERD](https://github.com/JinDDung2/sns-practice/wiki/ERD)
 
-* Use Case
+* [Use Case](https://github.com/JinDDung2/sns-practice/wiki/Use-Case)
 
-* Session Management
+* [Session Management](https://github.com/JinDDung2/sns-practice/wiki/Session-Management)
 
-* Cache Management
+* [Cache Management](https://github.com/JinDDung2/sns-practice/wiki/Cache-Management)
 
 * [Technical Issue](https://github.com/JinDDung2/sns-practice/wiki/Technical-Issue)
