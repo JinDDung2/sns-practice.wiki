@@ -6,7 +6,7 @@
 
 3. Spring Seucurity와 JWT token 적용기 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/Spring-Seucurity%EC%99%80-JWT-token-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 
-4. Spring Cache 활용하여 읽기 작업 성능 향상 👉
+4. Spring Cache 활용하여 읽기 작업 성능 향상 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/Spring-Cache-%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC-%EC%9D%BD%EA%B8%B0-%EC%9E%91%EC%97%85-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81)
 
 5. 효율적인 캐시 띄우기를 위한 Redis LFU Eviction 정책 고민 👉
 
