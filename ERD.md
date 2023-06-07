@@ -12,6 +12,6 @@ Post : memberId, createdDate
 
 Follow : fromMemberId, toMemberId (uindex)
 
-<img width="688" alt="image" src="https://github.com/JinDDung2/sns-practice/assets/92037996/6f23510d-f281-469e-93ad-cdb7be8b2b00">
+<img width="594" alt="image" src="https://github.com/JinDDung2/sns-practice/assets/92037996/68b4d16b-731e-418c-9650-4169c8db8f43">
 
 
