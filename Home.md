@@ -3,7 +3,7 @@
 ✅ 사용 기술 및 개발 환경
 <br/>
 <br/>
-Java, Spring Boot, IntelliJ, Gradle, MySQL, Redis, Docker, EC2
+Java, Spring Boot, IntelliJ, Gradle, jwt, MySQL, Redis, Docker, EC2
 ***
 
 * [Architecture](https://github.com/JinDDung2/sns-practice/wiki/Architecture)
