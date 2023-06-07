@@ -16,8 +16,4 @@ Java, Spring Boot, IntelliJ, Gradle, MySQL, Redis, Docker, EC2
 
 * [Use Case](https://github.com/JinDDung2/sns-practice/wiki/Use-Case)
 
-* [Session Management](https://github.com/JinDDung2/sns-practice/wiki/Session-Management)
-
-* [Cache Management](https://github.com/JinDDung2/sns-practice/wiki/Cache-Management)
-
 * [Technical Issue](https://github.com/JinDDung2/sns-practice/wiki/Technical-Issue)
