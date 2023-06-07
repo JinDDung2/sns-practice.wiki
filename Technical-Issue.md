@@ -4,7 +4,7 @@
 
 2. 세션 스토리지로 어떤 것을 사용할까? In-Memory VS Disk 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/%EC%84%B8%EC%85%98-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80%EB%A1%9C-%EC%96%B4%EB%96%A4-%EA%B2%83%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A0%EA%B9%8C%3F-In-Memory-VS-Disk)
 
-3. 세션 대신 토큰 사용 하기 👉 [Click]()
+3. 세션 대신 토큰 사용 하기 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/%EC%84%B8%EC%85%98-%EB%8C%80%EC%8B%A0-%ED%86%A0%ED%81%B0-%EC%82%AC%EC%9A%A9-%ED%95%98%EA%B8%B0)
 
 4. Spring Seucurity와 JWT token 적용기 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/Spring-Seucurity%EC%99%80-JWT-token-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 
