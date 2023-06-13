@@ -10,6 +10,6 @@
 
 5. Spring Cache 활용하여 읽기 작업 성능 향상 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/Spring-Cache-%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC-%EC%9D%BD%EA%B8%B0-%EC%9E%91%EC%97%85-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81)
 
-6. 효율적인 캐시 띄우기를 위한 Redi Eviction 정책 고민 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%BA%90%EC%8B%9C-%EB%9D%84%EC%9A%B0%EA%B8%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-Redi-Eviction-%EC%A0%95%EC%B1%85-%EA%B3%A0%EB%AF%BC)
+6. 효율적인 캐시 띄우기를 위한 Redis Eviction 정책 고민 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%BA%90%EC%8B%9C-%EB%9D%84%EC%9A%B0%EA%B8%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-Redi-Eviction-%EC%A0%95%EC%B1%85-%EA%B3%A0%EB%AF%BC)
 
 7. Redis 성능 향상을 위한 Redis 세션 저장소와 캐시 저장소의 분리 👉 [Click](https://github.com/JinDDung2/sns-practice/wiki/Redis-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%9D%84-%EC%9C%84%ED%95%9C-Redis-%EC%84%B8%EC%85%98-%EC%A0%80%EC%9E%A5%EC%86%8C%EC%99%80-%EC%BA%90%EC%8B%9C-%EC%A0%80%EC%9E%A5%EC%86%8C%EC%9D%98-%EB%B6%84%EB%A6%AC)
