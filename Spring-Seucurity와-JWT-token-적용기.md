@@ -25,3 +25,5 @@ Memcached는 문자열만 지원하지만, Redis는 문자열 뿐만 아니라 L
 ✅ 결과
 
 스프링 시큐리티를 적용하였고, JWT토큰을 통해 AccessToken과 RefreshToken을 발급받아 redis에 저장하였습니다.
+
+[Redis와 MemCacahed](https://velog.io/@wlsgur1533/Redis%EC%99%80-MemCacahed)
